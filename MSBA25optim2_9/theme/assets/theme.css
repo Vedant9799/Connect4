@@ -1,0 +1,1237 @@
+/**
+ Retro Arcade Theme for Connect 4 Lab
+ **/
+
+/* ============================================
+   GOOGLE FONTS - Pixel/Arcade style
+   ============================================ */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;500;700&display=swap');
+
+/* Stop panel-cols cutting off drop shadows */
+.anvil-panel-col {
+  padding-bottom: 10px;
+  margin-bottom: -10px;
+}
+
+.content > .placeholder {
+  margin: 16px;
+  color: #aaa;
+  font-size: 18px;
+  outline: 1px dotted;
+  padding: 16px;
+  text-align: center;
+}
+
+/* Put things on a 4px grid */
+.has-text .anvil-component-icon.left-icon { margin-right: 8px; }
+.has-text .anvil-component-icon.right-icon { margin-left: 8px; }
+
+a>.anvil-component-icon.left_edge-icon,
+a>.anvil-component-icon.right_edge-icon,
+.anvil-label>.anvil-component-icon.left_edge-icon,
+.anvil-label>.anvil-component-icon.right_edge-icon {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.anvil-label>.label-text, a>.link-text {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.file-loader>label {
+    padding: 8px;
+}
+.checkbox label, .radio label {
+    padding-top: 8px; padding-right: 8px; padding-bottom: 8px;
+}
+
+.anvil-spacing-above-none { margin-top: 0px; }
+.anvil-spacing-above-small { margin-top: 4px; }
+.anvil-spacing-above-medium { margin-top: 8px; }
+.anvil-spacing-above-large { margin-top: 16px; }
+.anvil-spacing-below-none { margin-bottom: 0px; }
+.anvil-spacing-below-small { margin-bottom: 4px; }
+.anvil-spacing-below-medium { margin-bottom: 8px; }
+.anvil-spacing-below-large { margin-bottom: 16px; }
+
+.col-padding.col-padding-tiny { padding: 0 2px; }
+.column-panel.col-padding-tiny > .anvil-panel-section > .anvil-panel-section-container > .anvil-panel-section-gutter { margin: 0 -2px; }
+
+.col-padding.col-padding-small { padding: 0 4px; }
+.column-panel.col-padding-small > .anvil-panel-section > .anvil-panel-section-container > .anvil-panel-section-gutter { margin: 0 -4px; }
+
+.col-padding.col-padding-medium { padding: 0 8px; }
+.column-panel.col-padding-medium > .anvil-panel-section > .anvil-panel-section-container > .anvil-panel-section-gutter { margin: 0 -8px; }
+
+.col-padding.col-padding-large { padding: 0 12px; }
+.column-panel.col-padding-large > .anvil-panel-section > .anvil-panel-section-container > .anvil-panel-section-gutter { margin: 0 -12px; }
+
+.col-padding.col-padding-huge { padding: 0 20px; }
+.column-panel.col-padding-huge > .anvil-panel-section > .anvil-panel-section-container > .anvil-panel-section-gutter { margin: 0 -20px; }
+
+.flow-panel.flow-spacing-tiny > .flow-panel-gutter { margin: 0 -2px; }
+.flow-panel.flow-spacing-tiny > .flow-panel-gutter > .flow-panel-item {
+  margin-left: 2px;
+  margin-right: 2px;
+}
+
+.flow-panel.flow-spacing-small > .flow-panel-gutter { margin: 0 -4px; }
+.flow-panel.flow-spacing-small > .flow-panel-gutter > .flow-panel-item {
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
+.flow-panel.flow-spacing-medium > .flow-panel-gutter { margin: 0 -8px; }
+.flow-panel.flow-spacing-medium > .flow-panel-gutter > .flow-panel-item {
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.flow-panel.flow-spacing-large > .flow-panel-gutter { margin: 0 -12px; }
+.flow-panel.flow-spacing-large > .flow-panel-gutter > .flow-panel-item {
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.flow-panel.flow-spacing-huge > .flow-panel-gutter { margin: 0 -20px; }
+.flow-panel.flow-spacing-huge > .flow-panel-gutter > .flow-panel-item{
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+
+/* ============================================
+   TYPOGRAPHY - Retro Arcade
+   ============================================ */
+body {
+  font-family: Roboto, Noto, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.4286;
+  color: %color:On Surface%;
+  background-color: %color:Background%;
+  min-height: calc(100vh - 56px);
+}
+
+@media print {
+  body {
+    background-color: white;
+  }
+}
+
+a, a:focus {
+  text-decoration: none;
+  color: #FFD700;
+}
+
+a:hover, a:active {
+  color: #FFA500;
+}
+
+.anvil-role-display {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 36px;
+  line-height: 48px;
+  font-weight: 400;
+  color: #FFD700;
+  text-shadow: 2px 2px 0px #FF4444, 4px 4px 0px rgba(0,0,0,0.3);
+}
+
+.anvil-role-headline {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 18px;
+  line-height: 32px;
+  font-weight: 400;
+  color: #FFD700;
+  text-shadow: 1px 1px 0px #FF4444;
+}
+
+.anvil-role-title {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 500;
+  color: #00E5FF;
+}
+
+.anvil-role-body {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  color: #E0E0E0;
+}
+
+.anvil-role-input-prompt {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.anvil-role-body > .label-text, .anvil-role-body .link-text {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* ============================================
+   PAGE STRUCTURE
+   ============================================ */
+.structure {
+  min-height: 100vh;
+  min-height: calc(100vh - %anvil-banner-height%);
+}
+
+.designer .structure {
+  height: initial;
+}
+
+.app-bar {
+  z-index: 1000;
+  position: fixed;
+  top: 0;
+  top: %anvil-banner-height%;
+  right: 0;
+  left: 0;
+}
+
+.nav-holder {
+  display: flex;
+}
+
+@media print {
+  .nav-holder {
+    overflow-y: initial;
+  }
+}
+
+.content > * > .anvil-container {
+  padding: 8px;
+}
+
+@media(min-width:991px) {
+  .content > * > .anvil-container {
+    padding: 16px 24px;
+  }
+}
+
+.content .anvil-measure-this {
+  padding-bottom: 1px;
+}
+
+.anvil-container-overflow {
+  overflow-x: visible;
+  overflow-y: visible;
+}
+
+/* Desktop: Nav bar pinned */
+.nav-holder {
+  display: flex;
+  flex-direction: row;
+}
+
+.nav-holder .left-nav {
+  position: fixed;
+  left: 0;
+  flex-shrink: 0;
+  min-width: 240px;
+  max-width: 400px;
+}
+
+.nav-shield {
+  display: none;
+}
+
+/* Mobile: Nav bar is a modal overlay */
+@media(max-width:998px) {
+  html:not(.designer) .nav-holder {
+    display: block;
+  }
+  html:not(.designer) .nav-holder .left-nav {
+    top: 0;
+    bottom: 0;
+    width: calc(100% - 56px);
+    max-width: 360px;
+    z-index: 3;
+    border-right: none;
+    border-radius: 0 20px 20px 0;
+    box-shadow: 0 16px 24px 2px rgba(0, 0, 0, 0.14), 0 6px 30px 5px rgba(0, 0, 0, 0.12), 0 8px 10px -5px rgba(0, 0, 0, 0.2);
+    display: none;
+    transition: right 0.5s;
+    height: 100%;
+  }
+
+  html:not(.designer) .nav-holder .left-nav.shown {
+    display: block;
+  }
+  .nav-shield.shown {
+    display: block;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    background-color: rgba(0,0,0,0.5);
+  }
+ }
+
+.nav-holder .left-nav, .left-nav-placeholder {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #2A1052 0%, #1A0A3E 100%);
+  border-right: 2px solid #6B3FA0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #E0E0E0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: fixed;
+  height: calc(100% - 54px);
+}
+
+
+.left-nav-placeholder {
+  display: block;
+  padding: 8px;
+  line-height: 1;
+  width: 58px;
+}
+.left-nav-placeholder .prompt {
+  display: inline-block;
+  white-space: nowrap;
+  transform: translate(-50%,0) rotate(-90deg) translate(-50%,0) translate(15px,16px);
+  padding: 16px 16px;
+  color: #888;
+  outline: 1px dotted #888;
+  visibility: hidden;
+}
+.anvil-highlight .left-nav-placeholder .prompt {
+  visibility: visible;
+}
+
+.left-nav > .column-panel {
+  padding: 24px 0;
+}
+.left-nav > .column-panel > .anvil-panel-section > .anvil-panel-section-container:not(.full-width-row) {
+  margin: 0 16px;
+  width: initial;
+  max-width: initial;
+  overflow-x: visible;
+}
+.left-nav > .column-panel > .anvil-panel-section:first-child > .anvil-panel-section-container.full-width-row {
+  margin-top: -24px;
+}
+.left-nav > .column-panel > .anvil-panel-section > .anvil-panel-section-container > .anvil-panel-section-gutter > .anvil-panel-row > .anvil-panel-col {
+  overflow-x: visible;
+}
+
+/* Sidebar icons */
+.left-nav .anvil-component-icon.left-icon {
+  width: 0;
+  margin-right: 24px;
+  position: relative;
+}
+
+.left-nav .anvil-component-icon.left_edge-icon, .left-nav .anvil-component-icon.right_edge-icon {
+  left: 16px;
+  padding-top: 2px;
+  width: 0;
+}
+
+.left-nav .anvil-component-icon.right_edge-icon {
+  left: initial;
+  right: 16px;
+  top: 0;
+  padding-top: 2px;
+}
+
+/* Sidebar links */
+.left-nav a, .left-nav .anvil-label, .left-nav .anvil-label.left_edge-icon, .left-nav .anvil-label.right_edge-icon {
+  color: #E0E0E0;
+  margin: 0 -8px;
+  padding: 4px 16px;
+  border-radius: 8px;
+}
+
+.left-nav .anvil-component.left_edge-icon {
+  padding-left: 72px;
+}
+
+.left-nav a:hover, .app-bar a:hover, .app-bar a:active {
+  background: rgba(255, 215, 0, 0.15);
+  opacity: 100%;
+}
+
+.left-nav a.anvil-role-selected, .app-bar a.anvil-role-selected  {
+  background-color: #3D1A78;
+  color: #FFD700;
+}
+
+.left-nav a.anvil-role-selected:hover, .app-bar a.anvil-role-selected:hover {
+  background: rgba(255, 215, 0, 0.2);
+}
+
+.designer .nav-holder .left-nav {
+  min-width: 56px;
+}
+
+.designer .nav-holder .left-nav > .anvil-component {
+  min-width: 160px;
+}
+
+.nav-holder .left-nav > .anvil-component {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.nav-holder {
+  flex: 1;
+}
+
+.content {
+  flex: 1;
+  overflow-x: hidden;
+}
+
+/* ============================================
+   APP BAR - Arcade Header
+   ============================================ */
+.app-bar {
+  min-height: 56px;
+  padding: 0 16px 0 72px;
+  position: fixed;
+  width: 100%;
+
+  line-height: 40px;
+  font-size: 20px;
+  font-family: 'Press Start 2P', cursive;
+
+  background: linear-gradient(180deg, #3D1A78 0%, #2A1052 100%);
+  border-bottom: 3px solid #FFD700;
+  transition: background-color 250ms;
+
+  z-index: 1;
+}
+
+.app-bar.scrolled {
+  background: linear-gradient(180deg, #4A2090 0%, #3D1A78 100%);
+  transition: background 250ms;
+}
+
+.app-bar .anvil-component {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.app-bar > .sidebar-toggle { display:block; float:left;  margin-left: -61px; }
+.app-bar > .top-left-btn { float: left; margin-left: -60px; margin-right: -40px; }
+.app-bar > .title { float: left; }
+.app-bar > .title > .placeholder { outline: 1px dotted; padding-left: 16px; padding-right: 16px; margin: 8px 8px 0; display:none; }
+.app-bar > .app-bar-nav { float: right; font-weight: normal; }
+.app-bar > .app-bar-nav .placeholder { margin-top: 8px; padding: 0 8px; }
+.anvil-highlight .app-bar > .app-bar-nav .placeholder { outline: 1px dotted #ccc; }
+.anvil-highlight .app-bar > .title > .placeholder { display:block; }
+
+.app-bar a, .app-bar .anvil-component {
+  display: block;
+  color: #FFD700;
+  line-height: 30px;
+  min-width: 30px;
+  min-height: 30px;
+  margin: 5px 4px 0;
+}
+
+.app-bar .title .anvil-component {
+  margin-left: 0;
+}
+
+.app-bar input.anvil-component, .app-bar .anvil-component input {
+  line-height: 30px;
+  color: white;
+}
+
+.app-bar select.form-control {
+  height: 43px;
+}
+
+.app-bar .anvil-component-icon-present .anvil-component-icon, .app-bar .sidebar-toggle .fa {
+  width: 30px;
+  text-align: center;
+  color: #FFD700;
+}
+
+.app-bar-nav > .anvil-container {
+  margin: 0;
+  padding: 0;
+  min-height: 56px;
+}
+
+.anvil-highlight .app-bar-nav > .anvil-container:not(.has-components):not(a) {
+  outline: 1px dotted #fff;
+  margin-top: 8px;
+  min-height: 40px;
+  padding: 5px 8px;
+}
+
+.anvil-highlight .app-bar-nav > .anvil-container:not(.has-components):not(a)::after {
+  content: "Drop Links here"
+}
+
+.app-bar a, .app-bar a.anvil-component {
+  padding: 5px;
+  margin: 8px 0 0;
+  border-radius: 8px;
+}
+
+.app-bar a .link-text {
+  padding: 0 4px;
+}
+.app-bar a.has-text .anvil-component-icon.left {
+  margin-right: 4px;
+}
+.app-bar a.has-text .anvil-component-icon.right {
+  margin-left: 4px;
+}
+
+
+/* ============================================
+   DIALOGS & NOTIFICATIONS
+   ============================================ */
+.modal-content, body>div[data-notify="container"] {
+  border-radius: 12px;
+  background: linear-gradient(180deg, #3D1A78 0%, #2A1052 100%);
+  border: 2px solid #FFD700;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+.modal-header {
+  padding: 24px 24px 0px;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 16px;
+  line-height: 28px;
+  border: 0;
+  color: #FFD700;
+}
+
+.modal-body {
+  padding: 24px;
+  font-size: 16px;
+  color: #E0E0E0;
+}
+
+.modal-footer {
+  padding: 0px 8px 14px 24px;
+  border: 0;
+}
+
+.modal-footer .btn, .modal-footer .btn:focus, .modal-footer .btn:active {
+  box-shadow: none;
+  top: 0;
+}
+
+/* Notifications */
+body>div[data-notify="container"] {
+  background: linear-gradient(180deg, #3D1A78 0%, #2A1052 100%);
+  border: 2px solid #FFD700;
+  padding: 24px;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+body>div[data-notify="container"]>span[data-notify="title"] {
+  display: block;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 12px;
+  font-weight: 500;
+  color: #FFD700;
+}
+
+body>div[data-notify="container"]>span[data-notify="message"] {
+  display: block;
+  padding: 20px 0 0;
+  font-size: 16px;
+  color: #E0E0E0;
+}
+
+body>div[data-notify="container"].alert-success{
+  background: linear-gradient(180deg, #1A5C2A 0%, #0D3318 100%);
+  border-color: #00E676;
+}
+
+body>div[data-notify="container"].alert-success>span[data-notify="title"]{
+  color: #00E676;
+}
+
+body>div[data-notify="container"].alert-danger{
+  background: linear-gradient(180deg, #5C1A1A 0%, #330D0D 100%);
+  border-color: #FF4444;
+}
+
+body>div[data-notify="container"].alert-danger>span[data-notify="title"]{
+  color: #FF4444;
+}
+
+body>div[data-notify="container"].alert-warning{
+  background: linear-gradient(180deg, #5C4A1A 0%, #33290D 100%);
+  border-color: #FFD700;
+}
+
+body>div[data-notify="container"].alert-warning>span[data-notify="title"]{
+  color: #FFD700;
+}
+
+button.close > span, button.close {
+  color: #FFD700;
+  text-shadow: none;
+}
+
+/* ============================================
+   BUTTONS - Arcade Style
+   ============================================ */
+.btn, .btn-default, .file-loader>label {
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 10px 24px;
+  min-height: 40px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+
+  border: 0;
+  background-image: none;
+  background-color: transparent;
+  color: #FFD700;
+  text-shadow: none;
+  box-shadow: none;
+  -webkit-box-shadow: none;
+
+  position: relative;
+}
+
+.btn:hover,.file-loader>label:hover {
+  background-color: rgba(255, 215, 0, 0.15);
+  background-image: none;
+  outline: none;
+  color: #FFD700;
+}
+
+.btn:active, .btn:focus, .btn:active:focus, .file-loader>label:active, .file-loader>label:focus, .file-loader>label:active:focus {
+  background-color: rgba(255, 215, 0, 0.25);
+  background-image: none;
+  outline: none;
+  box-shadow: none;
+  color: #FFD700;
+}
+
+
+.anvil-role-outlined-button > .btn, .anvil-role-outlined-button.file-loader>label {
+  color: #FFD700;
+  border: solid 2px #6B3FA0;
+  border-radius: 8px;
+}
+
+.anvil-role-outlined-button > .btn:hover, .anvil-role-outlined-button.file-loader>label:hover {
+  background-color: rgba(255, 215, 0, 0.1);
+  border-color: #FFD700;
+}
+
+.anvil-role-outlined-button > .btn:focus, .anvil-role-outlined-button > .btn:active,
+.anvil-role-outlined-button.file-loader>label:focus, .anvil-role-outlined-button.file-loader>label:active{
+  background-color: rgba(255, 215, 0, 0.2);
+  color: #FFD700;
+}
+
+.anvil-role-filled-button > .btn, .btn-primary, .anvil-role-filled-button.file-loader>label {
+  background: linear-gradient(180deg, #FF4444 0%, #CC0000 100%);
+  color: #FFFFFF;
+  border: 2px solid #FF6666;
+  border-radius: 8px;
+  box-shadow: 0 4px 0 #990000, 0 6px 10px rgba(0,0,0,0.3);
+  text-shadow: 1px 1px 0px rgba(0,0,0,0.3);
+}
+
+.anvil-role-filled-button > .btn:hover, .btn-primary:hover, .anvil-role-filled-button.file-loader>label:hover {
+  background: linear-gradient(180deg, #FF6666 0%, #DD2222 100%);
+  box-shadow: 0 4px 0 #990000, 0 8px 15px rgba(0,0,0,0.4);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.anvil-role-filled-button > .btn:focus, .btn-primary:focus, .anvil-role-filled-button > .btn:active,
+.btn-primary:active, .anvil-role-filled-button > .btn:active:hover, .btn-primary:active:hover,
+.anvil-role-filled-button.file-loader>label:focus, .anvil-role-filled-button.file-loader>label:active,
+.anvil-role-filled-button.file-loader>label:active:focus
+{
+  background: linear-gradient(180deg, #CC0000 0%, #AA0000 100%);
+  color: #FFFFFF;
+  box-shadow: 0 2px 0 #990000;
+  transform: translateY(2px);
+}
+
+.anvil-role-elevated-button > .btn, .anvil-role-elevated-button.file-loader>label {
+  color: #FFD700;
+  background: linear-gradient(180deg, #3D1A78 0%, #2A1052 100%);
+  border: 2px solid #6B3FA0;
+  box-shadow: 0 4px 0 #1A0A3E, 0 6px 10px rgba(0,0,0,0.3);
+}
+
+.anvil-role-elevated-button > .btn:focus, .anvil-role-elevated-button > .btn:active,
+.anvil-role-elevated-button > .btn:active:focus, .anvil-role-elevated-button.file-loader>label:focus,
+.anvil-role-elevated-button.file-loader>label:active, .anvil-role-elevated-button.file-loader>label:active:focus {
+  background: linear-gradient(180deg, #2A1052 0%, #1A0A3E 100%);
+  color: #FFD700;
+  box-shadow: 0 2px 0 #1A0A3E;
+  transform: translateY(2px);
+}
+
+.anvil-role-elevated-button > .btn:hover, .anvil-role-elevated-button.file-loader>label:hover {
+  background: linear-gradient(180deg, #4A2090 0%, #3D1A78 100%);
+  box-shadow: 0 4px 0 #1A0A3E, 0 8px 15px rgba(0,0,0,0.4);
+  transform: translateY(-1px);
+}
+
+.anvil-role-tonal-button > .btn, .anvil-role-tonal-button.file-loader>label {
+  color: #FFD700;
+  background-color: #3D1A78;
+  border: 2px solid #6B3FA0;
+}
+
+.anvil-role-tonal-button > .btn:focus, .anvil-role-tonal-button > .btn:active, .anvil-role-tonal-button > .btn:active:focus,
+.anvil-role-tonal-button.file-loader>label:focus, .anvil-role-tonal-button.file-loader>label:active, .anvil-role-tonal-button.file-loader>label:focus:active {
+  background: #2A1052;
+  color: #FFD700;
+}
+
+.anvil-role-tonal-button > .btn:hover, .anvil-role-tonal-button.file-loader>label:hover{
+  background: #4A2090;
+  color: #FFD700;
+}
+
+.btn-default[disabled], .btn-default[disabled]:hover, .file-loader.anvil-disabled>label, .file-loader.anvil-disabled>label:hover {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.38);
+}
+
+.anvil-role-tonal-button > .btn[disabled], .anvil-role-tonal-button> .btn[disabled]:hover,
+.anvil-role-tonal-button.file-loader.anvil-disabled>label, .anvil-role-tonal-button.file-loader.anvil-disabled>label:hover,
+.anvil-role-filled-button > .btn[disabled], .anvil-role-filled-button > .btn[disabled]:hover,
+.anvil-role-filled-button.file-loader.anvil-disabled>label, .anvil-role-filled-button.file-loader.anvil-disabled>label:hover,
+.anvil-role-elevated-button > .btn[disabled], .anvil-role-elevated-button > .btn[disabled]:hover,
+.anvil-role-elevated-button.file-loader.anvil-disabled>label, .anvil-role-elevated-button.file-loader.anvil-disabled>label:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.38);
+  box-shadow: none;
+  transform: none;
+}
+
+.anvil-role-outlined-button > .btn[disabled], .anvil-role-outlined-button.file-loader.anvil-disabled>label {
+  border-color: rgba(255, 255, 255, 0.38);
+  background-color: transparent;
+}
+
+
+/* ============================================
+   CARDS - Arcade Panel Style
+   ============================================ */
+.anvil-role-outlined-card {
+  overflow: hidden;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #2A1052 0%, #1A0A3E 100%);
+  border: 2px solid #6B3FA0;
+  padding: 15px;
+}
+
+.anvil-role-elevated-card {
+  overflow: hidden;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #3D1A78 0%, #2A1052 100%);
+  box-shadow: 0 4px 0 #1A0A3E, 0 8px 20px rgba(0,0,0,0.4);
+  padding: 15px;
+}
+
+.anvil-role-tonal-card {
+  overflow: hidden;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #3D1A78 0%, #2A1052 100%);
+  border: 2px solid #6B3FA0;
+  padding: 15px;
+}
+
+/* Arcade Card */
+.anvil-role-arcade-card {
+  overflow: hidden;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #3D1A78 0%, #2A1052 100%);
+  border: 3px solid #FFD700;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.2), inset 0 0 30px rgba(0,0,0,0.2);
+}
+
+.column-panel.anvil-role-card > .anvil-panel-section > .anvil-panel-section-container.full-width-row {
+  margin-left: -12px;
+  margin-right: -12px;
+  width: initial;
+  max-width: initial;
+}
+
+.column-panel.anvil-role-card > .anvil-panel-section:first-child > .anvil-panel-section-container.full-width-row {
+  margin-top: -8px;
+}
+.column-panel.anvil-role-card > .anvil-panel-section:last-child > .anvil-panel-section-container.full-width-row {
+  margin-bottom: -8px;
+}
+
+
+/* ============================================
+   TEXT INPUTS - Arcade Style
+   ============================================ */
+input.anvil-component, textarea.anvil-component, .anvil-component select, .anvil-datepicker input {
+  font-size: 16px;
+  line-height: 1.5;
+  border-radius: 8px;
+  background-color: #1A0A3E;
+  color: #FFFFFF;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+  border: 2px solid #6B3FA0;
+}
+
+.anvil-dropdown {
+  font-size: 16px;
+}
+
+.anvil-component select {
+  font-size: inherit;
+}
+
+input.anvil-component, .anvil-component select, .anvil-datepicker input, textarea.anvil-component {
+  padding: 8px 16px;
+  border: 2px solid #6B3FA0;
+  border-radius: 8px;
+}
+
+.anvil-dropdown select.form-control {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  height: calc(1.5em + 17px);
+}
+
+.anvil-dropdown {
+  position: relative;
+}
+.anvil-dropdown form:before {
+    content: "\25BC";
+    position: absolute;
+    right: 0;
+    font-size: 80%;
+    line-height: calc(1.8em + 8px);
+    color: #FFD700;
+    pointer-events:none;
+    padding: 4px 4px;
+}
+
+.anvil-component select, .anvil-datepicker input { margin-bottom: 4px; }
+input.anvil-component.anvil-spacing-below-none { margin-bottom: 4px; }
+input.anvil-component.anvil-spacing-below-small { margin-bottom: 8px; }
+input.anvil-component.anvil-spacing-below-medium { margin-bottom: 12px; }
+input.anvil-component.anvil-spacing-below-large { margin-bottom: 20px; }
+
+input.anvil-component::-webkit-input-placeholder, textarea.anvil-component::-webkit-input-placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+input.anvil-component::-moz-placeholder, textarea.anvil-component::-moz-placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+input.anvil-component::placeholder, textarea.anvil-component::placeholder  {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+input.anvil-component:hover, input.anvil-component:focus, textarea.anvil-component:hover, textarea.anvil-component:focus,
+.anvil-component select:hover, .anvil-component select:focus, .anvil-datepicker input:hover, .anvil-datepicker input:focus {
+  border: 2px solid #FFD700;
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.3), inset 0 2px 4px rgba(0,0,0,0.3);
+}
+
+
+input.anvil-component[disabled], .anvil-component select[disabled], .anvil-datepicker input[disabled], textarea.anvil-component[disabled],
+textarea.anvil-component.anvil-role-input-error[disabled], input.anvil-component.anvil-role-input-error[disabled],
+.anvil-component.anvil-role-input-error select[disabled], .anvil-datepicker.anvil-role-input-error input[disabled] {
+  background-color: rgba(0,0,0,0.2);
+  color: rgba(255, 255, 255, 0.38);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.anvil-component select:hover, .anvil-component select:focus {
+  padding-bottom: 8px;
+}
+
+/* Outlined text inputs */
+textarea.anvil-component.anvil-role-outlined, input.anvil-component.anvil-role-outlined,
+.anvil-component.anvil-role-outlined select, .anvil-datepicker.anvil-role-outlined input {
+  background-color: #1A0A3E;
+  border: 2px solid #6B3FA0;
+  border-radius: 8px;
+  color: #FFFFFF;
+}
+
+textarea.anvil-component.anvil-role-outlined:hover, textarea.anvil-component.anvil-role-outlined:focus,
+input.anvil-component.anvil-role-outlined:hover, input.anvil-component.anvil-role-outlined:focus,
+.anvil-component.anvil-role-outlined select:hover, .anvil-component.anvil-role-outlined select:focus,
+.anvil-datepicker.anvil-role-outlined input:hover, .anvil-datepicker.anvil-role-outlined input:focus{
+  border: 2px solid #FFD700;
+  padding: 8px 16px;
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.3);
+}
+
+textarea.anvil-component.anvil-role-outlined-error:hover, textarea.anvil-component.anvil-role-outlined-error:focus,
+input.anvil-component.anvil-role-outlined-error:hover, input.anvil-component.anvil-role-outlined-error:focus,
+.anvil-component.anvil-role-outlined-error select:hover, .anvil-component.anvil-role-outlined-error select:focus,
+.anvil-datepicker.anvil-role-outlined-error input:hover, .anvil-datepicker.anvil-role-outlined-error input:focus{
+  border: 2px solid #FF1744;
+  padding-bottom: 8px;
+}
+
+textarea.anvil-component.anvil-role-outlined[disabled], input.anvil-component.anvil-role-outlined[disabled],
+.anvil-component.anvil-role-outlined select[disabled], .anvil-datepicker.anvil-role-outlined input[disabled],
+textarea.anvil-component.anvil-role-outlined-error[disabled], input.anvil-component.anvil-role-outlined-error[disabled],
+.anvil-component.anvil-role-outlined-error select[disabled], .anvil-datepicker.anvil-role-outlined-error input[disabled] {
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.38);
+  padding-bottom: 8px;
+}
+
+.daterangepicker td.active {
+  background: #FF4444;
+}
+
+.daterangepicker td.available:hover {
+  background: rgba(255, 215, 0, 0.2);
+}
+
+.daterangepicker td.active:hover {
+  background: #FF6666;
+}
+
+.daterangepicker td.off {
+  color: rgba(255, 255, 255, 0.38);
+}
+
+textarea.anvil-component.anvil-role-outlined-error, input.anvil-component.anvil-role-outlined-error,
+.anvil-component.anvil-role-outlined-error select, .anvil-datepicker.anvil-role-outlined-error input {
+  color: #FF1744;
+  background-color: #1A0A3E;
+  border: 2px solid #FF1744;
+  border-radius: 8px;
+}
+
+textarea.anvil-component.anvil-role-input-error, input.anvil-component.anvil-role-input-error,
+.anvil-component.anvil-role-input-error select, .anvil-datepicker.anvil-role-input-error input {
+  color: #FF1744;
+  border-color: #FF1744;
+}
+
+
+/* ============================================
+   CHECKBOXES & RADIO BUTTONS
+   ============================================ */
+.checkbox input, .radio input {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  border-radius: 3px;
+  background-color: #1A0A3E;
+  border: 2px solid #6B3FA0;
+}
+
+.radio input {
+  border-radius : 50%;
+}
+
+.checkbox input:hover, .radio input:hover {
+  border-color: #FFD700;
+}
+
+.checkbox input:focus, .radio input:focus {
+  outline: 0;
+}
+
+.radio input:focus {
+  border-radius: 10px;
+}
+
+.checkbox input[type="checkbox"][disabled]:hover, .radio input[type="radio"][disabled]:hover,
+.checkbox input[type="checkbox"][disabled], .radio input[type="radio"][disabled] {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+input[disabled] ~ span {
+  cursor: not-allowed;
+  color: rgba(255, 255, 255, 0.38);
+}
+
+.checkbox input, .radio input {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkbox input:checked, .radio input:checked {
+  background-color: #FF4444;
+  border-color: #FF4444;
+  color: #FFFFFF;
+}
+
+.checkbox input:checked:before {
+  font-family: "FontAwesome";
+  content: "\f00c";
+  font-size: 10px;
+}
+
+.checkbox input:indeterminate:before {
+  font-family: "FontAwesome";
+  content: "\f068";
+  font-size: 10px;
+}
+
+.radio input:checked:before {
+  font-family: "FontAwesome";
+  content: "\f111";
+  font-size: 8px;
+}
+
+.checkbox, .radio {
+  font-size: 16px;
+  color: #E0E0E0;
+}
+
+/* ============================================
+   DATA GRIDS
+   ============================================ */
+.anvil-role-tonal-data-grid.anvil-data-grid > .data-grid-child-panel>div.auto-grid-header {
+  background: linear-gradient(180deg, #3D1A78 0%, #2A1052 100%);
+  border-bottom: 2px solid #6B3FA0;
+  border-radius: 12px 12px 0 0;
+}
+
+.anvil-role-tonal-data-grid.anvil-data-grid > .data-grid-child-panel>div.auto-grid-header div.data-row-col > div {
+  padding: 12px;
+  text-align: center !important;
+  color: #FFD700;
+  font-weight: 700;
+}
+
+.anvil-role-tonal-data-grid.anvil-data-grid {
+  border-radius: 12px;
+  border: 2px solid #6B3FA0;
+}
+
+.anvil-role-tonal-data-grid.anvil-data-grid .data-grid-child-panel div.data-row-col {
+  border-left: 1px solid #6B3FA0;
+  border-bottom: 1px solid #6B3FA0;
+}
+
+.anvil-role-tonal-data-grid.anvil-data-grid .data-grid-child-panel div.data-row-col:first-child {
+  border-left: 0;
+}
+
+.anvil-role-tonal-data-grid.anvil-data-grid > .data-grid-child-panel>div.auto-grid-header div.data-row-col {
+  border-top: 0;
+  border-bottom: 0;
+  border-right: 0;
+}
+
+
+/* Plots */
+div.plot-container.plotly svg.main-svg {
+  border: 2px solid #6B3FA0;
+  border-radius: 12px;
+}
+
+.plot-container.plotly .main-svg .parcoords .y-axis .axis .tick > text {
+  text-shadow: none !important;
+}
+
+.plot-container.plotly .main-svg .parcoords .y-axis .axis > path.domain {
+  stroke: #6B3FA0;
+}
+
+.anvil-spinner {
+    --anvil-spinner-bg: #3D1A78;
+}
+
+
+/* ============================================
+   GAME BOARD - Connect 4 Arcade Cabinet
+   ============================================ */
+
+/* Game slot buttons */
+.anvil-role-slot > button {
+  width: 50px !important;
+  height: 50px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+  min-width: 0px !important;
+  margin: 5px !important;
+  border-radius: 50%;
+  box-shadow: inset 2px 2px 5px rgba(0,0,0,0.4), inset -1px -1px 3px rgba(255,255,255,0.1);
+  border: none;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.anvil-role-slot > button:hover {
+  transform: scale(1.05);
+  box-shadow: inset 2px 2px 5px rgba(0,0,0,0.4), 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+/* The game board container */
+.anvil-role-game-board {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5), inset 0 0 30px rgba(0,0,0,0.2);
+  border: 3px solid #1565C0;
+}
+
+/* Arcade Sign In Button */
+.anvil-role-arcade-signin > .btn {
+  background: linear-gradient(180deg, #FF4444 0%, #CC0000 100%);
+  color: #FFFFFF;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 14px;
+  border: 3px solid #FF6666;
+  border-radius: 12px;
+  padding: 15px 40px;
+  box-shadow: 0 6px 0 #990000, 0 8px 15px rgba(0,0,0,0.4);
+  text-shadow: 2px 2px 0px rgba(0,0,0,0.3);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.anvil-role-arcade-signin > .btn:hover {
+  background: linear-gradient(180deg, #FF6666 0%, #DD2222 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 #990000, 0 12px 20px rgba(0,0,0,0.5);
+}
+
+.anvil-role-arcade-signin > .btn:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #990000;
+}
+
+/* Game Control Buttons */
+.anvil-role-game-control-btn > .btn {
+  background: linear-gradient(180deg, #4CAF50 0%, #2E7D32 100%);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 12px;
+  border: 2px solid #66BB6A;
+  border-radius: 8px;
+  padding: 8px 16px;
+  box-shadow: 0 3px 0 #1B5E20, 0 5px 10px rgba(0,0,0,0.3);
+  text-transform: uppercase;
+}
+
+.anvil-role-game-control-btn > .btn:hover {
+  background: linear-gradient(180deg, #66BB6A 0%, #43A047 100%);
+  transform: translateY(-1px);
+}
+
+.anvil-role-game-control-btn > .btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #1B5E20;
+}
+
+/* ============================================
+   RICH TEXT TABLES - Dark Arcade Theme
+   ============================================ */
+
+/* Outer wrapper — full width, rounded border */
+.anvil-rich-text table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #6B3FA0;
+  margin: 16px 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Header row */
+.anvil-rich-text thead tr,
+.anvil-rich-text table tr:first-child {
+  background: linear-gradient(180deg, #3D1A78 0%, #2A1052 100%);
+}
+
+.anvil-rich-text thead th,
+.anvil-rich-text table tr:first-child th,
+.anvil-rich-text table tr:first-child td {
+  color: #FFD700;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-bottom: 2px solid #6B3FA0;
+  border-right: 1px solid #6B3FA0;
+  text-align: left;
+  letter-spacing: 0.3px;
+}
+
+.anvil-rich-text thead th:last-child,
+.anvil-rich-text table tr:first-child th:last-child,
+.anvil-rich-text table tr:first-child td:last-child {
+  border-right: none;
+}
+
+/* All body rows — single flat dark background (no alternating) */
+.anvil-rich-text tbody tr,
+.anvil-rich-text table tr:not(:first-child) {
+  background-color: #120830;
+}
+
+/* Subtle hover highlight */
+.anvil-rich-text tbody tr:hover,
+.anvil-rich-text table tr:not(:first-child):hover {
+  background-color: #1E0D45;
+}
+
+/* Body cells */
+.anvil-rich-text tbody td,
+.anvil-rich-text table tr:not(:first-child) td {
+  color: #E0E0E0;
+  padding: 9px 14px;
+  border-bottom: 1px solid #2A1A50;
+  border-right: 1px solid #2A1A50;
+  vertical-align: top;
+}
+
+.anvil-rich-text tbody td:last-child,
+.anvil-rich-text table tr:not(:first-child) td:last-child {
+  border-right: none;
+}
+
+/* Last row — no bottom border */
+.anvil-rich-text tbody tr:last-child td,
+.anvil-rich-text table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Bold text inside cells stays gold */
+.anvil-rich-text table td strong,
+.anvil-rich-text table th strong {
+  color: #FFD700;
+}
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1A0A3E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6B3FA0;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FFD700;
+}

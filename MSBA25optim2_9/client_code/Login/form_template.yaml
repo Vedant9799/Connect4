@@ -1,0 +1,59 @@
+components:
+- components:
+  - components:
+    - layout_properties: {grid_position: 'HHDUJI,OGMAEE'}
+      name: title_label
+      properties: {align: center, font_size: 28, icon_align: left, role: display, text: CONNECT 4 LAB}
+      type: Label
+    - layout_properties: {grid_position: 'DMLGKS,NFNWDM'}
+      name: label_2
+      properties: {font_size: 14, foreground: '#E0E0E0', text: 'Email:'}
+      type: Label
+    - layout_properties: {grid_position: 'UOFGGN,ZVANON'}
+      name: email
+      properties:
+        background: '#1A0A3E'
+        foreground: '#FFFFFF'
+        italic: false
+        margin: [6, 0, 6, 0]
+        placeholder: Enter your email
+        role: outlined
+        visible: true
+      type: TextBox
+    - layout_properties: {grid_position: 'EZXOJL,OSNNAR'}
+      name: label_1
+      properties: {font_size: 14, foreground: '#E0E0E0', text: 'Password:'}
+      type: Label
+    - event_bindings: {}
+      layout_properties: {grid_position: 'DUZXTH,WYTHLL'}
+      name: password
+      properties:
+        align: left
+        background: '#1A0A3E'
+        foreground: '#FFFFFF'
+        hide_text: true
+        margin: [null, null, null, 0]
+        placeholder: Enter your password
+        role: outlined
+      type: TextBox
+    - layout_properties: {grid_position: 'SYJRKW,RJABTY'}
+      name: spacer_2
+      properties: {height: 24}
+      type: Spacer
+    - event_bindings: {}
+      layout_properties: {full_width_row: false, grid_position: 'ICCTUT,RQZDBI'}
+      name: login
+      properties: {align: full, background: '', bold: true, font_size: 14, role: arcade-signin, text: SIGN IN}
+      type: Button
+    layout_properties: {expand: false, width: 420}
+    name: column_panel_1
+    properties: {background: '', role: tonal-card}
+    type: ColumnPanel
+  layout_properties: {full_width_row: false, grid_position: 'GEITCU,GOPXSD'}
+  name: flow_panel_1
+  properties: {align: center, background: '', vertical_align: middle}
+  type: FlowPanel
+container:
+  properties: {col_widths: '{}'}
+  type: ColumnPanel
+is_package: true

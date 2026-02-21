@@ -1,0 +1,130 @@
+color_scheme:
+  colors:
+  - {color: '#FF4444', name: Primary}
+  - {color: '#3D1A78', name: Primary Container}
+  - {color: '#FFFFFF', name: On Primary}
+  - {color: '#FFD700', name: On Primary Container}
+  - {color: '#FF6B35', name: Secondary}
+  - {color: '#2A1052', name: Secondary Container}
+  - {color: '#FFFFFF', name: On Secondary}
+  - {color: '#E0E0E0', name: On Secondary Container}
+  - {color: '#00E5FF', name: Tertiary}
+  - {color: '#1A0A3E', name: Tertiary Container}
+  - {color: '#FFFFFF', name: On Tertiary}
+  - {color: '#FFD700', name: On Tertiary Container}
+  - {color: '#FF1744', name: Error}
+  - {color: '#1A0A3E', name: Background}
+  - {color: '#2A1052', name: Surface}
+  - {color: '#FFFFFF', name: On Background}
+  - {color: '#FFFFFF', name: On Surface}
+  - {color: '#3D1A78', name: Surface Variant}
+  - {color: '#E0E0E0', name: On Surface Variant}
+  - {color: '#6B3FA0', name: Outline}
+  - {color: 'rgba(255, 255, 255, 0.38)', name: On Disabled}
+  - {color: 'rgba(255, 255, 255, 0.12)', name: Disabled Container}
+  - {color: 'rgba(255, 255, 255, 0.08)', name: Light Overlay 1}
+  - {color: 'rgba(255, 255, 255, 0.12)', name: Light Overlay 2}
+  - {color: 'rgba(0, 0, 0, 0.08)', name: Dark Overlay 1}
+  - {color: 'rgba(0, 0, 0, 0.12)', name: Dark Overlay 2}
+  - {color: 'rgba(255, 68, 68, 0.05)', name: Primary Overlay 1}
+  - {color: 'rgba(255, 68, 68, 0.08)', name: Primary Overlay 2}
+  - {color: 'rgba(255, 68, 68, 0.11)', name: Primary Overlay 3}
+  preset_groups:
+  - name: Colour Scheme
+    options:
+    - colors:
+      - {color: '#FF4444', name: Primary}
+      - {color: '#3D1A78', name: Primary Container}
+      - {color: '#FFFFFF', name: On Primary}
+      - {color: '#FFD700', name: On Primary Container}
+      - {color: '#FF6B35', name: Secondary}
+      - {color: '#2A1052', name: Secondary Container}
+      - {color: '#FFFFFF', name: On Secondary}
+      - {color: '#E0E0E0', name: On Secondary Container}
+      - {color: '#00E5FF', name: Tertiary}
+      - {color: '#1A0A3E', name: Tertiary Container}
+      - {color: '#FFFFFF', name: On Tertiary}
+      - {color: '#FFD700', name: On Tertiary Container}
+      - {color: '#FF1744', name: Error}
+      - {color: '#1A0A3E', name: Background}
+      - {color: '#2A1052', name: Surface}
+      - {color: '#FFFFFF', name: On Background}
+      - {color: '#FFFFFF', name: On Surface}
+      - {color: '#3D1A78', name: Surface Variant}
+      - {color: '#E0E0E0', name: On Surface Variant}
+      - {color: '#6B3FA0', name: Outline}
+      - {color: 'rgba(255, 255, 255, 0.38)', name: On Disabled}
+      - {color: 'rgba(255, 255, 255, 0.12)', name: Disabled Container}
+      - {color: 'rgba(255, 255, 255, 0.08)', name: Light Overlay 1}
+      - {color: 'rgba(255, 255, 255, 0.12)', name: Light Overlay 2}
+      - {color: 'rgba(0, 0, 0, 0.08)', name: Dark Overlay 1}
+      - {color: 'rgba(0, 0, 0, 0.12)', name: Dark Overlay 2}
+      - {color: 'rgba(255, 68, 68, 0.05)', name: Primary Overlay 1}
+      - {color: 'rgba(255, 68, 68, 0.08)', name: Primary Overlay 2}
+      - {color: 'rgba(255, 68, 68, 0.11)', name: Primary Overlay 3}
+      name: Retro Arcade
+roles:
+- components: [Label]
+  name: input-prompt
+- components: [Link]
+  name: selected
+- components: [ColumnPanel, LinearPanel, XYPanel, RepeatingPanel]
+  display_in_toolbox: true
+  name: outlined-card
+  title: Outlined Card
+- components: [ColumnPanel, LinearPanel, XYPanel, RepeatingPanel]
+  display_in_toolbox: false
+  name: elevated-card
+  title: Elevated Card
+- components: [ColumnPanel, LinearPanel, XYPanel, RepeatingPanel]
+  display_in_toolbox: false
+  name: tonal-card
+  title: Tonal Card
+- components: [Button, FileLoader]
+  display_in_toolbox: true
+  name: outlined-button
+  title: Outlined Button
+- components: [Button, FileLoader]
+  display_in_toolbox: false
+  name: filled-button
+  title: Filled Button
+- components: [Button, FileLoader]
+  display_in_toolbox: false
+  name: elevated-button
+  title: Elevated Button
+- components: [Button, FileLoader]
+  display_in_toolbox: false
+  name: tonal-button
+  title: Tonal Button
+- components: [TextBox, TextArea, DatePicker, DropDown]
+  display_in_toolbox: true
+  name: outlined
+  title: Outlined TextBox
+- components: [Label, Link]
+  name: display
+- components: [Label, Link]
+  name: headline
+- components: [Label, Link]
+  name: title
+- components: [Label, Link]
+  name: body
+- components: [DataGrid]
+  name: tonal-data-grid
+- components: [TextBox, TextArea, DatePicker, DropDown]
+  name: outlined-error
+- components: [TextBox, TextArea, DatePicker, DropDown]
+  name: input-error
+- components: [Button]
+  name: slot
+- components: [Button]
+  name: arcade-btn
+  title: Arcade Button
+- components: [ColumnPanel, LinearPanel, FlowPanel]
+  name: arcade-card
+  title: Arcade Card
+- components: [Button]
+  name: arcade-signin
+  title: Arcade Sign In
+- components: [Button]
+  name: game-control-btn
+  title: Game Control Button

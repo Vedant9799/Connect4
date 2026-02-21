@@ -1,0 +1,37 @@
+components:
+- layout_properties: {slot: default}
+  name: content_panel
+  properties: {}
+  type: ColumnPanel
+- components:
+  - event_bindings: {}
+    layout_properties: {full_width_row: true, grid_position: 'AAAAAA,BBBBBB'}
+    name: overview
+    properties: {align: full, bold: false, foreground: '#FFD700', icon: 'fa:home', role: filled-button, text: Overview, underline: false}
+    type: Button
+  - event_bindings: {}
+    layout_properties: {full_width_row: true, grid_position: 'XLBXZY,LCHTVT'}
+    name: article
+    properties: {align: full, bold: false, foreground: '#FFD700', icon: 'fa:newspaper-o', role: outlined-button, text: Article, underline: false}
+    type: Button
+  - event_bindings: {}
+    layout_properties: {full_width_row: true, grid_position: 'CCCCCC,DDDDDD'}
+    name: analysis
+    properties: {align: full, bold: false, foreground: '#FFD700', icon: 'fa:bar-chart', role: outlined-button, text: Examples & Analysis, underline: false}
+    type: Button
+  - layout_properties: {full_width_row: true, grid_position: 'KRQWXV,OLGHZF'}
+    name: game
+    properties: {align: full, foreground: '#FFD700', icon: 'fa:gamepad', icon_align: left, role: outlined-button, text: Play Game}
+    type: Button
+  - layout_properties: {full_width_row: true, grid_position: 'MGWXWU,EOEQNN'}
+    name: logout
+    properties: {align: full, foreground: '#FFD700', icon: 'fa:sign-out', role: outlined-button, text: Log Out}
+    type: Button
+  layout_properties: {slot: left-nav}
+  name: column_panel_1
+  properties: {}
+  type: ColumnPanel
+container:
+  properties: {html: '@theme:standard-page.html', visible: true}
+  type: HtmlTemplate
+is_package: true
